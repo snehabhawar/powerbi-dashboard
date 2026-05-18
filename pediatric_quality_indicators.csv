@@ -1,0 +1,501 @@
+Facility ID,State,Hospital Type,Primary Pediatric Condition,Pediatric Discharges,Pediatric Safety Score,Pediatric Complication Rate,Avg Pediatric Length of Stay,Pediatric Readmission Rate,Pediatric Quality Score,Data Year
+469382,NE,Acute Care Hospitals,Pediatric Asthma,507,4.5,3.27,4.3,12.93,56.1,2022
+032057,FL,Children's Hospital,Pediatric Asthma,3277,8.4,2.83,3.1,7.21,56.6,2022
+068656,MO,Acute Care Hospitals,Pediatric Diabetes Complication,789,5.7,4.24,5.6,6.05,71.2,2022
+170266,AK,Children's Hospital,Neonatal Jaundice,2916,6.1,1.28,2.2,5.33,85.8,2021
+301370,IL,Children's Hospital,Pediatric Pneumonia,3929,7.0,1.69,2.6,7.08,68.6,2021
+419387,RI,Children's Hospital,Pediatric Appendicitis,1391,8.0,2.24,2.5,11.12,55.5,2022
+546005,MT,Acute Care Hospitals,Neonatal Jaundice,652,9.0,4.04,4.3,13.95,88.4,2021
+575428,OR,Children's Hospital,Pediatric Diabetes Complication,2894,7.4,1.94,2.7,7.93,61.9,2022
+209123,NY,Children's Hospital,Pediatric Gastroenteritis,3816,6.0,2.41,3.2,9.83,64.6,2023
+010600,WY,Critical Access Hospitals,Pediatric Diabetes Complication,486,4.4,3.94,3.1,13.56,65.4,2021
+357236,LA,Critical Access Hospitals,Pediatric Diabetes Complication,634,5.4,4.54,4.3,9.72,68.6,2022
+598154,KY,Acute Care Hospitals,Pediatric Appendicitis,296,5.8,1.84,3.6,13.62,83.5,2022
+498558,NY,Acute Care Hospitals,Pediatric Seizure,512,6.7,1.59,3.0,12.27,60.1,2022
+500786,TX,Acute Care Hospitals,Pediatric UTI,494,7.8,1.43,2.7,15.76,90.6,2022
+165288,MD,Acute Care Hospitals,Pediatric Pneumonia,333,6.3,5.1,1.2,10.63,70.9,2023
+566933,NM,Acute Care Hospitals,Pediatric Appendicitis,751,6.1,5.45,3.2,14.3,58.9,2022
+437399,AL,Children's Hospital,Pediatric Gastroenteritis,2443,6.5,4.24,2.0,8.46,70.1,2022
+385191,NM,Critical Access Hospitals,Pediatric UTI,461,7.0,3.36,4.4,10.08,69.4,2021
+218574,MT,Critical Access Hospitals,Pediatric Gastroenteritis,64,7.9,3.96,4.3,8.01,86.9,2021
+622025,OK,Acute Care Hospitals,Neonatal Jaundice,630,4.8,3.39,4.0,9.94,99,2023
+402078,NV,Acute Care Hospitals,Pediatric Pneumonia,767,7.7,3.02,3.2,12.54,63.2,2021
+297937,KS,Children's Hospital,Pediatric Gastroenteritis,664,7.8,2.98,2.4,7.23,92.1,2021
+233509,ME,Acute Care Hospitals,Neonatal Jaundice,713,9.3,1.94,2.7,8.07,63.2,2021
+620806,NV,Children's Hospital,Pediatric Gastroenteritis,1891,6.6,3.36,3.1,8.75,62.5,2022
+030481,RI,Acute Care Hospitals,Pediatric Diabetes Complication,321,8.5,3.7,3.0,10.09,52.3,2021
+397152,NV,Acute Care Hospitals,Pediatric Appendicitis,628,6.7,4.05,2.6,5.75,68.2,2023
+581413,AK,Acute Care Hospitals,Pediatric Seizure,189,4.6,2.26,3.3,9.48,45.4,2022
+617041,SD,Critical Access Hospitals,Pediatric Seizure,103,7.8,2.58,2.5,5.86,99,2022
+063046,NE,Critical Access Hospitals,Pediatric Asthma,788,5.0,6.01,3.6,7.63,59.4,2022
+239975,NC,Children's Hospital,Pediatric Seizure,4494,8.2,1.66,2.1,10.89,99,2023
+508370,NH,Children's Hospital,Pediatric Seizure,2409,8.8,3.07,2.3,11.11,79.4,2021
+243239,VA,Children's Hospital,Pediatric Asthma,2595,7.6,1.77,4.1,7.97,78.1,2022
+659469,DE,Children's Hospital,Pediatric Appendicitis,4218,6.6,2.11,3.1,5.92,55.9,2021
+582093,MO,Acute Care Hospitals,Pediatric Gastroenteritis,623,5.4,3.83,3.6,8.19,70.9,2023
+176932,LA,Children's Hospital,Pediatric Gastroenteritis,4061,6.5,2.76,3.0,6.44,72.9,2022
+059406,NJ,Acute Care Hospitals,Neonatal Jaundice,203,5.9,2.41,3.4,10.46,90.1,2023
+176890,NM,Acute Care Hospitals,Pediatric Gastroenteritis,677,6.0,4.36,3.4,7.13,51.3,2021
+062579,NH,Children's Hospital,Pediatric Seizure,4358,7.9,2.54,3.9,4.17,74.8,2021
+086820,NM,Acute Care Hospitals,Pediatric Pneumonia,675,8.6,4.77,2.0,13.38,55.8,2022
+424851,SD,Critical Access Hospitals,Pediatric Asthma,564,5.6,2.55,3.1,8.99,56.7,2021
+150815,WV,Children's Hospital,Pediatric Seizure,873,8.3,2.25,3.2,10.03,70.0,2021
+667925,ME,Acute Care Hospitals,Pediatric Diabetes Complication,393,8.3,4.1,1.9,9.12,70.4,2021
+020140,ID,Children's Hospital,Pediatric Seizure,2022,8.4,1.6,2.6,6.64,65.9,2022
+179397,TX,Children's Hospital,Pediatric Appendicitis,3861,7.2,1.89,2.3,8.89,77.2,2023
+149817,MD,Acute Care Hospitals,Neonatal Jaundice,319,10.0,1.97,3.4,13.86,61.9,2022
+648552,OR,Acute Care Hospitals,Pediatric Appendicitis,726,7.0,5.44,3.3,11.65,77.1,2023
+380859,WY,Children's Hospital,Neonatal Jaundice,2394,6.9,1.4,2.5,6.29,91.8,2023
+073919,WI,Children's Hospital,Pediatric Asthma,845,9.0,1.79,1.9,6.57,62.4,2021
+121765,ME,Acute Care Hospitals,Pediatric UTI,145,2.6,2.45,3.0,12.59,67.9,2022
+254099,ME,Acute Care Hospitals,Pediatric Seizure,127,6.3,3.84,5.1,10.07,57.9,2023
+013403,UT,Acute Care Hospitals,Pediatric Pneumonia,384,6.6,2.76,3.3,7.97,94.5,2023
+114838,WV,Acute Care Hospitals,Pediatric Diabetes Complication,608,2.7,4.45,3.9,12.87,64.2,2021
+589365,SC,Acute Care Hospitals,Pediatric Seizure,74,7.8,2.77,3.0,9.93,77.1,2021
+092583,MD,Critical Access Hospitals,Pediatric Pneumonia,128,8.7,3.34,2.7,13.38,72.5,2023
+621879,VT,Acute Care Hospitals,Pediatric Pneumonia,434,7.7,2.19,2.3,13.8,47.4,2023
+413907,MS,Acute Care Hospitals,Pediatric Seizure,464,5.4,5.45,4.5,14.25,63.5,2023
+123347,TN,Acute Care Hospitals,Pediatric Seizure,135,7.5,3.56,3.7,5.95,79.2,2021
+349903,MI,Acute Care Hospitals,Neonatal Jaundice,138,7.8,5.06,3.6,13.55,37.3,2021
+608783,MI,Children's Hospital,Pediatric Gastroenteritis,2321,9.3,1.05,2.7,8.5,78.9,2021
+179431,FL,Children's Hospital,Neonatal Jaundice,2984,7.7,1.98,2.8,9.29,69.5,2022
+037825,ND,Children's Hospital,Pediatric Pneumonia,3015,7.0,1.19,2.9,5.66,74.6,2023
+123669,ND,Acute Care Hospitals,Pediatric Asthma,479,7.3,4.47,2.3,14.22,52.0,2022
+131036,VA,Critical Access Hospitals,Pediatric Gastroenteritis,632,7.8,3.42,3.7,8.7,73.5,2022
+592766,MO,Acute Care Hospitals,Pediatric Diabetes Complication,474,8.1,4.72,4.2,7.69,54.0,2023
+082133,WA,Acute Care Hospitals,Pediatric UTI,433,7.3,4.27,2.6,11.05,39.6,2022
+606751,TX,Acute Care Hospitals,Pediatric Gastroenteritis,393,4.6,2.67,3.7,12.13,55.1,2022
+497214,CT,Acute Care Hospitals,Pediatric UTI,610,5.6,1.78,2.6,16.74,75.2,2022
+544151,WA,Children's Hospital,Pediatric Appendicitis,2406,9.1,1.47,3.0,11.19,54.6,2021
+339964,CT,Acute Care Hospitals,Pediatric Appendicitis,790,3.6,2.25,2.7,16.28,76.1,2023
+350036,SC,Children's Hospital,Pediatric Asthma,2240,9.5,2.63,2.6,9.98,48.1,2021
+284681,ID,Children's Hospital,Pediatric Asthma,1212,9.0,1.77,3.2,6.56,63.9,2021
+265837,MS,Acute Care Hospitals,Pediatric UTI,748,4.2,3.46,3.7,11.94,79.6,2021
+155096,WI,Children's Hospital,Pediatric Seizure,3523,6.8,1.53,2.4,8.74,70.6,2022
+164512,NV,Children's Hospital,Pediatric Seizure,2370,7.6,1.42,3.1,14.16,89.0,2021
+485764,AL,Acute Care Hospitals,Pediatric Appendicitis,150,6.3,3.98,3.8,8.0,64.7,2021
+386418,MO,Acute Care Hospitals,Pediatric UTI,522,8.1,5.35,3.6,11.56,68.3,2021
+646060,MA,Acute Care Hospitals,Pediatric Appendicitis,437,6.8,2.36,3.5,8.8,46.9,2023
+398163,NJ,Acute Care Hospitals,Pediatric Diabetes Complication,100,5.4,3.7,2.5,9.33,92.0,2022
+288083,MD,Acute Care Hospitals,Pediatric Pneumonia,88,5.3,5.25,3.3,11.89,72.6,2023
+218803,GA,Acute Care Hospitals,Pediatric Gastroenteritis,115,7.6,3.17,4.3,15.82,54.2,2021
+340777,ID,Critical Access Hospitals,Pediatric Seizure,603,4.9,3.55,1.7,5.55,49.2,2022
+062658,SD,Acute Care Hospitals,Pediatric Seizure,164,7.3,4.38,3.2,13.82,33.6,2021
+283433,MN,Children's Hospital,Pediatric UTI,516,8.0,2.91,2.6,10.92,70.1,2023
+436157,RI,Acute Care Hospitals,Pediatric Asthma,483,7.5,1.12,2.9,9.1,45.8,2022
+260281,NC,Children's Hospital,Pediatric Pneumonia,2863,7.1,1.87,2.8,8.23,87.7,2022
+143637,ND,Children's Hospital,Pediatric UTI,3031,7.2,2.79,2.9,5.07,87.9,2021
+324911,SD,Acute Care Hospitals,Pediatric Diabetes Complication,704,5.9,3.42,4.8,7.54,74.1,2021
+635551,MI,Children's Hospital,Pediatric UTI,1208,9.4,1.67,2.6,7.26,53.3,2023
+427822,CO,Acute Care Hospitals,Pediatric Gastroenteritis,346,4.9,2.58,1.9,11.06,47.9,2023
+356240,CO,Acute Care Hospitals,Pediatric UTI,530,6.7,4.22,4.2,10.52,45.2,2022
+591543,IL,Acute Care Hospitals,Pediatric Pneumonia,312,4.3,3.2,3.3,11.12,76.7,2023
+084442,MI,Children's Hospital,Pediatric Gastroenteritis,3136,9.7,2.89,2.9,4.41,60.4,2021
+195653,WA,Critical Access Hospitals,Neonatal Jaundice,746,8.9,3.51,3.2,11.48,81.7,2021
+211159,OH,Acute Care Hospitals,Pediatric Seizure,326,5.8,3.85,2.9,7.66,41.8,2022
+189452,NJ,Acute Care Hospitals,Pediatric Gastroenteritis,438,7.8,1.8,1.9,12.97,71.1,2023
+508217,NM,Acute Care Hospitals,Pediatric Pneumonia,577,4.4,2.85,3.7,12.35,76.7,2021
+192481,LA,Critical Access Hospitals,Pediatric Pneumonia,457,7.7,2.82,3.2,8.57,75.0,2021
+564635,NE,Children's Hospital,Pediatric UTI,3297,10.0,2.33,2.7,8.56,78.4,2021
+613635,VA,Acute Care Hospitals,Pediatric Seizure,303,6.2,2.57,2.9,10.44,70.1,2021
+180556,CO,Children's Hospital,Neonatal Jaundice,2146,6.5,2.61,2.7,5.65,62.4,2021
+491142,WY,Acute Care Hospitals,Pediatric Diabetes Complication,254,4.9,3.81,2.4,17.02,68.6,2022
+172999,RI,Children's Hospital,Neonatal Jaundice,4271,6.8,1.97,3.4,8.22,83.8,2023
+245613,NE,Children's Hospital,Pediatric Pneumonia,3004,9.2,1.81,2.6,8.77,72.4,2021
+494715,MO,Critical Access Hospitals,Pediatric Diabetes Complication,54,6.3,4.11,5.0,11.97,50.6,2022
+256630,KS,Children's Hospital,Pediatric Gastroenteritis,2773,9.2,0.81,3.0,8.71,77.6,2023
+563307,NJ,Critical Access Hospitals,Pediatric Gastroenteritis,656,5.9,3.36,3.6,7.91,59.4,2022
+216607,IL,Children's Hospital,Pediatric Appendicitis,2635,4.2,0.49,2.6,6.65,81.4,2023
+016815,IL,Acute Care Hospitals,Pediatric Asthma,375,5.3,3.92,4.0,13.56,64.9,2022
+111415,WV,Critical Access Hospitals,Pediatric Seizure,201,5.9,2.47,2.6,12.14,79.7,2021
+389202,WA,Acute Care Hospitals,Pediatric Diabetes Complication,90,4.5,1.42,2.6,10.61,56.7,2021
+575159,MA,Acute Care Hospitals,Pediatric Gastroenteritis,446,5.9,4.73,2.6,17.64,60.9,2022
+618793,SC,Acute Care Hospitals,Pediatric Asthma,291,7.7,4.72,2.3,15.75,76.0,2023
+578970,HI,Children's Hospital,Pediatric Asthma,3639,8.4,2.96,3.1,6.98,85.2,2023
+441713,AZ,Children's Hospital,Pediatric UTI,3735,9.3,1.16,2.1,7.04,66.0,2022
+285505,MA,Acute Care Hospitals,Pediatric Gastroenteritis,763,4.7,3.79,3.4,9.09,68.0,2022
+266151,VA,Critical Access Hospitals,Pediatric Appendicitis,229,1.0,1.7,3.5,13.04,63.6,2021
+590100,NH,Children's Hospital,Pediatric UTI,769,6.9,1.58,2.0,6.55,85.5,2022
+108908,HI,Children's Hospital,Neonatal Jaundice,3011,8.4,2.49,3.5,11.04,71.9,2021
+667194,MS,Acute Care Hospitals,Pediatric Pneumonia,142,8.2,3.9,3.8,10.65,26.1,2022
+289787,WY,Acute Care Hospitals,Pediatric Pneumonia,598,7.6,3.94,4.3,13.01,51.2,2023
+356480,MN,Children's Hospital,Pediatric Gastroenteritis,1540,5.4,1.13,3.3,9.22,90.0,2021
+483418,MD,Children's Hospital,Pediatric UTI,1376,7.5,2.62,3.5,7.38,77.1,2022
+453693,CO,Acute Care Hospitals,Pediatric Gastroenteritis,291,4.7,6.03,2.5,15.21,80.4,2023
+172061,PA,Children's Hospital,Pediatric UTI,1452,6.5,2.67,2.9,7.75,84.5,2021
+015815,TN,Acute Care Hospitals,Pediatric Asthma,436,4.0,1.53,3.4,9.42,53.1,2022
+268176,KS,Acute Care Hospitals,Pediatric Seizure,314,6.8,3.58,2.4,12.76,99,2021
+302137,MI,Children's Hospital,Pediatric Diabetes Complication,2879,8.6,3.28,3.2,6.5,67.7,2022
+408383,DE,Acute Care Hospitals,Neonatal Jaundice,470,6.9,3.44,5.1,9.25,63.0,2022
+105326,KS,Children's Hospital,Neonatal Jaundice,2611,7.9,0.38,2.1,5.74,85.9,2022
+588479,NY,Children's Hospital,Pediatric Diabetes Complication,787,7.7,0.1,2.9,10.11,73.7,2021
+317420,ME,Critical Access Hospitals,Pediatric Seizure,698,6.4,1.87,3.5,12.74,44.4,2022
+212512,WA,Acute Care Hospitals,Pediatric Diabetes Complication,792,7.9,2.39,2.9,10.5,73.0,2023
+452375,ME,Children's Hospital,Pediatric Pneumonia,2341,8.2,2.67,3.0,3.88,65.1,2023
+497576,MS,Children's Hospital,Pediatric Diabetes Complication,1680,7.8,1.86,3.2,9.63,99,2022
+022039,ND,Critical Access Hospitals,Pediatric UTI,153,7.9,5.24,3.1,7.93,86.8,2022
+240284,PA,Acute Care Hospitals,Pediatric Seizure,529,5.0,2.94,3.7,8.59,80.9,2023
+431948,DE,Acute Care Hospitals,Pediatric Asthma,752,5.3,2.12,3.0,6.62,44.8,2023
+540459,OR,Acute Care Hospitals,Pediatric Asthma,748,5.9,2.56,2.5,8.17,34.7,2022
+101162,GA,Acute Care Hospitals,Neonatal Jaundice,122,8.1,3.78,3.5,14.24,99,2022
+248969,NC,Critical Access Hospitals,Pediatric Asthma,763,4.4,2.8,1.0,7.17,86.7,2022
+295578,ND,Acute Care Hospitals,Pediatric UTI,555,3.9,3.88,3.0,14.66,64.4,2023
+107924,KY,Critical Access Hospitals,Neonatal Jaundice,206,8.0,3.02,5.8,8.13,51.2,2022
+376644,VA,Acute Care Hospitals,Pediatric UTI,501,2.6,1.91,2.6,10.93,61.6,2023
+408859,UT,Acute Care Hospitals,Pediatric UTI,414,5.6,5.28,3.2,13.95,55.8,2023
+428802,CO,Acute Care Hospitals,Pediatric Seizure,775,7.3,2.39,5.0,10.86,87.5,2022
+341738,FL,Children's Hospital,Neonatal Jaundice,2010,8.6,3.75,2.9,9.71,90.3,2021
+473299,NE,Acute Care Hospitals,Pediatric Gastroenteritis,799,8.8,2.66,3.4,14.35,66.6,2022
+063267,NM,Acute Care Hospitals,Pediatric Appendicitis,784,8.8,2.45,3.7,10.64,61.4,2023
+550491,IA,Children's Hospital,Pediatric Asthma,1490,9.0,1.84,2.8,3.27,81.4,2022
+651391,AZ,Children's Hospital,Pediatric Pneumonia,2494,7.3,2.75,2.0,9.05,75.8,2023
+244054,NY,Children's Hospital,Pediatric Pneumonia,1629,6.9,1.38,3.7,6.21,83.0,2021
+082934,WV,Acute Care Hospitals,Neonatal Jaundice,312,9.7,4.27,4.7,7.79,48.8,2023
+490548,MA,Children's Hospital,Pediatric Seizure,1201,7.4,2.31,3.2,8.1,70.6,2022
+330016,MI,Acute Care Hospitals,Pediatric Asthma,606,8.2,3.12,3.5,16.13,79.0,2022
+307572,MD,Children's Hospital,Pediatric Pneumonia,2597,6.0,2.63,1.7,7.2,63.3,2021
+590829,NM,Children's Hospital,Pediatric UTI,3777,8.6,1.23,2.1,8.68,81.3,2023
+579606,IN,Acute Care Hospitals,Pediatric Seizure,93,4.8,1.74,3.2,12.75,59.4,2023
+487111,NC,Acute Care Hospitals,Pediatric Gastroenteritis,596,9.5,4.41,2.1,13.13,64.4,2023
+323922,PA,Critical Access Hospitals,Pediatric Seizure,66,7.8,3.98,4.1,7.63,83.1,2023
+622555,MD,Children's Hospital,Pediatric Appendicitis,3293,6.0,2.64,2.6,7.9,69.0,2022
+586511,VT,Children's Hospital,Pediatric Seizure,615,9.0,2.03,2.9,8.63,70.9,2023
+086366,TN,Acute Care Hospitals,Pediatric Diabetes Complication,393,7.8,0.66,3.1,12.31,42.6,2023
+613656,OH,Children's Hospital,Pediatric Diabetes Complication,1512,5.9,1.49,2.6,8.23,68.7,2021
+289947,MD,Critical Access Hospitals,Pediatric Diabetes Complication,699,5.8,1.01,3.4,14.35,69.2,2022
+598638,IL,Children's Hospital,Neonatal Jaundice,178,8.0,2.34,3.1,10.97,92.3,2023
+369537,AR,Acute Care Hospitals,Pediatric Asthma,768,7.3,2.48,3.8,17.65,72.2,2021
+223488,FL,Acute Care Hospitals,Pediatric UTI,599,3.8,5.86,2.7,12.38,71.3,2021
+209449,TX,Acute Care Hospitals,Pediatric Appendicitis,433,8.8,2.96,2.2,8.56,58.0,2021
+413458,SD,Acute Care Hospitals,Pediatric Diabetes Complication,362,6.9,3.07,2.6,9.83,63.6,2022
+365785,ID,Critical Access Hospitals,Neonatal Jaundice,256,9.2,2.61,4.1,4.73,72.3,2023
+460771,NE,Acute Care Hospitals,Pediatric Appendicitis,258,7.3,2.97,4.6,16.88,60.5,2021
+347903,OH,Acute Care Hospitals,Pediatric Appendicitis,62,8.2,2.03,3.7,11.71,54.4,2023
+378846,WA,Acute Care Hospitals,Pediatric Appendicitis,350,6.8,3.51,3.4,18.96,38.0,2021
+460665,WV,Critical Access Hospitals,Neonatal Jaundice,258,7.3,2.49,3.1,13.75,53.2,2022
+492663,OH,Acute Care Hospitals,Pediatric Seizure,519,10.0,4.26,4.9,5.39,62.9,2021
+034814,MS,Acute Care Hospitals,Pediatric Asthma,433,6.0,2.42,3.8,13.37,73.5,2023
+573751,PA,Acute Care Hospitals,Pediatric Diabetes Complication,245,5.3,3.96,3.1,4.11,65.2,2022
+051673,KY,Critical Access Hospitals,Pediatric Seizure,750,7.2,1.31,3.1,12.81,56.8,2023
+187935,NY,Children's Hospital,Pediatric Asthma,531,8.1,1.6,2.6,8.47,88.0,2021
+465674,NE,Children's Hospital,Pediatric Pneumonia,1945,7.6,2.07,2.2,8.13,71.6,2023
+294914,SD,Critical Access Hospitals,Pediatric Diabetes Complication,554,8.7,3.02,3.5,10.04,66.6,2021
+658565,NC,Acute Care Hospitals,Pediatric Pneumonia,193,5.4,4.47,3.5,15.84,99,2022
+010426,MN,Acute Care Hospitals,Pediatric Seizure,425,1.5,2.73,2.3,12.13,69.7,2021
+438232,TN,Children's Hospital,Pediatric Diabetes Complication,815,8.8,1.36,2.9,8.3,93.0,2021
+574608,CO,Critical Access Hospitals,Pediatric Pneumonia,349,9.7,1.77,2.2,12.27,80.2,2023
+566117,OR,Critical Access Hospitals,Pediatric Asthma,287,5.2,4.82,3.2,15.33,99,2023
+635381,AZ,Children's Hospital,Pediatric Gastroenteritis,1747,7.8,1.8,1.9,7.53,84.4,2021
+121580,OR,Acute Care Hospitals,Pediatric Diabetes Complication,590,4.5,2.54,2.3,14.9,71.6,2023
+056229,WA,Children's Hospital,Pediatric Pneumonia,489,5.7,2.09,3.2,6.26,42.5,2023
+170264,MT,Acute Care Hospitals,Pediatric Appendicitis,40,4.6,3.47,3.6,15.42,89.6,2022
+370664,NV,Children's Hospital,Pediatric Appendicitis,752,8.4,1.04,1.9,9.26,67.5,2023
+650968,SD,Children's Hospital,Pediatric UTI,3241,8.2,1.88,3.4,7.4,78.4,2022
+036226,CT,Children's Hospital,Pediatric Diabetes Complication,4247,8.2,2.54,3.0,5.53,85.9,2022
+643053,MO,Children's Hospital,Pediatric Diabetes Complication,2440,8.1,1.84,3.9,5.55,69.6,2021
+449590,OR,Children's Hospital,Pediatric Appendicitis,2252,7.7,1.65,3.1,9.04,72.1,2022
+408592,NM,Children's Hospital,Pediatric Appendicitis,3008,7.1,3.3,2.0,8.28,83.4,2022
+147236,CT,Children's Hospital,Pediatric Diabetes Complication,2771,8.2,3.94,2.3,6.24,65.1,2023
+458463,RI,Children's Hospital,Pediatric UTI,2511,6.7,1.12,2.4,8.37,94.0,2022
+627890,MA,Acute Care Hospitals,Neonatal Jaundice,599,5.8,1.51,4.0,12.08,66.0,2023
+269250,IL,Children's Hospital,Pediatric Seizure,270,7.5,2.61,3.1,4.41,63.9,2021
+332452,NE,Critical Access Hospitals,Pediatric Gastroenteritis,268,5.8,3.98,1.8,20.15,76.2,2022
+091248,PA,Acute Care Hospitals,Pediatric Diabetes Complication,557,5.6,1.16,2.2,16.65,88.6,2023
+459246,RI,Children's Hospital,Pediatric Gastroenteritis,2958,7.6,2.48,2.7,11.34,82.0,2022
+641263,WI,Acute Care Hospitals,Pediatric Pneumonia,450,6.6,4.13,2.3,11.14,65.7,2023
+041245,VT,Acute Care Hospitals,Pediatric Gastroenteritis,800,6.3,3.6,3.6,14.03,53.9,2021
+082575,DE,Children's Hospital,Pediatric Appendicitis,2903,9.6,1.33,2.2,7.94,82.6,2021
+534903,NH,Critical Access Hospitals,Pediatric Pneumonia,737,8.1,4.12,3.5,15.84,62.7,2023
+457471,KS,Children's Hospital,Pediatric UTI,1361,6.7,0.22,2.9,10.33,88.7,2021
+124976,ID,Acute Care Hospitals,Pediatric Seizure,212,5.0,4.4,2.9,10.79,48.6,2023
+127309,CA,Children's Hospital,Pediatric Gastroenteritis,4448,8.4,1.75,3.5,10.25,67.2,2022
+622452,ND,Acute Care Hospitals,Pediatric Pneumonia,611,4.5,2.26,4.8,7.06,51.1,2023
+069943,MD,Children's Hospital,Pediatric UTI,1147,8.5,2.6,3.2,11.15,60.2,2023
+430652,MO,Acute Care Hospitals,Pediatric Gastroenteritis,443,4.3,2.31,3.5,17.86,51.9,2021
+248652,OK,Children's Hospital,Pediatric Appendicitis,4061,8.6,2.54,2.6,8.41,61.5,2022
+283904,AL,Critical Access Hospitals,Pediatric Seizure,585,4.7,4.87,4.0,10.54,86.0,2021
+260868,CO,Children's Hospital,Pediatric Appendicitis,1856,8.0,2.66,2.5,11.75,62.4,2023
+519598,WV,Critical Access Hospitals,Pediatric Appendicitis,126,7.0,3.02,1.7,7.41,61.0,2021
+175841,WI,Critical Access Hospitals,Neonatal Jaundice,569,6.4,3.76,4.1,6.72,88.7,2022
+019768,AZ,Critical Access Hospitals,Pediatric Seizure,99,7.1,5.58,3.1,12.23,65.6,2023
+081850,PA,Acute Care Hospitals,Pediatric Diabetes Complication,737,7.4,3.53,3.6,13.5,58.5,2021
+520312,OR,Acute Care Hospitals,Pediatric UTI,182,8.0,2.87,3.3,4.31,48.2,2023
+462249,UT,Children's Hospital,Pediatric Diabetes Complication,1160,6.0,4.28,3.0,7.39,61.9,2021
+130945,KS,Children's Hospital,Pediatric Seizure,3267,8.9,0.64,3.5,6.79,69.6,2021
+126740,SD,Children's Hospital,Pediatric Appendicitis,3350,5.5,1.54,2.1,8.88,66.6,2023
+255885,AL,Children's Hospital,Pediatric Pneumonia,2984,8.1,1.22,2.2,12.04,73.4,2022
+156414,LA,Acute Care Hospitals,Pediatric UTI,300,6.2,2.59,4.4,6.89,62.4,2023
+089047,WI,Children's Hospital,Pediatric Asthma,3814,9.5,2.42,3.6,8.13,91.1,2022
+234346,IL,Children's Hospital,Pediatric Gastroenteritis,2522,6.1,3.25,3.3,9.3,75.2,2021
+220923,MS,Children's Hospital,Pediatric Diabetes Complication,1968,6.8,2.46,2.0,10.59,90.9,2021
+106782,PA,Acute Care Hospitals,Pediatric Seizure,541,6.7,5.05,4.5,2.7,68.1,2022
+453556,VT,Children's Hospital,Pediatric Pneumonia,781,8.7,2.18,3.1,7.57,66.4,2021
+262573,TN,Children's Hospital,Pediatric Asthma,610,7.3,1.73,2.6,9.37,86.2,2023
+071484,GA,Acute Care Hospitals,Pediatric Pneumonia,232,7.3,2.34,3.1,15.1,55.9,2022
+572263,NV,Acute Care Hospitals,Neonatal Jaundice,153,7.2,3.12,2.2,9.97,85.0,2023
+141870,ME,Children's Hospital,Neonatal Jaundice,2521,6.4,1.14,2.7,8.18,85.1,2021
+362945,KS,Critical Access Hospitals,Pediatric Pneumonia,405,9.1,3.3,5.1,14.29,55.4,2021
+202402,MS,Acute Care Hospitals,Pediatric Diabetes Complication,592,4.7,4.96,4.4,12.04,88.1,2021
+017541,AK,Children's Hospital,Pediatric Appendicitis,162,10.0,2.49,3.4,7.53,45.3,2022
+066803,SD,Acute Care Hospitals,Pediatric Gastroenteritis,665,6.2,3.76,4.2,9.25,54.5,2021
+646131,OH,Acute Care Hospitals,Pediatric Pneumonia,410,8.3,2.72,4.0,10.72,67.3,2021
+633940,CO,Acute Care Hospitals,Pediatric Appendicitis,66,5.2,4.3,2.3,11.63,83.4,2021
+077349,VT,Children's Hospital,Pediatric Seizure,1392,7.4,3.03,3.0,4.92,76.7,2021
+088899,MS,Children's Hospital,Pediatric Asthma,1017,7.2,0.47,3.3,6.58,75.0,2023
+111640,SD,Children's Hospital,Pediatric Seizure,4114,7.8,1.83,3.0,7.22,73.6,2021
+503555,KY,Children's Hospital,Neonatal Jaundice,994,7.8,1.36,2.8,8.41,89.1,2021
+663426,NM,Acute Care Hospitals,Pediatric Gastroenteritis,402,10.0,4.52,5.0,12.67,66.2,2023
+266788,WV,Acute Care Hospitals,Pediatric UTI,747,6.4,4.09,3.8,8.77,69.8,2021
+522341,ID,Acute Care Hospitals,Pediatric Asthma,538,6.3,3.63,2.7,11.97,80.7,2022
+499711,MA,Children's Hospital,Pediatric Appendicitis,1693,6.9,2.07,2.6,6.52,73.6,2023
+469470,NY,Acute Care Hospitals,Neonatal Jaundice,760,9.9,4.83,4.5,12.0,56.3,2023
+230282,VT,Children's Hospital,Pediatric Appendicitis,3132,9.0,2.09,3.2,8.38,75.6,2021
+471240,GA,Acute Care Hospitals,Pediatric Asthma,105,4.7,5.45,2.0,10.78,85.4,2022
+035612,NJ,Children's Hospital,Pediatric Pneumonia,3280,7.4,1.64,2.7,7.62,62.6,2022
+302005,KY,Acute Care Hospitals,Pediatric UTI,412,7.8,2.8,3.9,12.37,61.2,2023
+270736,CT,Children's Hospital,Pediatric Diabetes Complication,2622,8.6,2.64,3.2,8.49,85.3,2022
+131264,KY,Children's Hospital,Pediatric Gastroenteritis,790,6.8,2.34,2.6,5.46,61.9,2021
+241149,MA,Children's Hospital,Pediatric Diabetes Complication,2964,6.0,2.43,2.7,7.79,82.6,2021
+618159,MT,Critical Access Hospitals,Neonatal Jaundice,579,7.0,3.66,3.5,9.83,99,2021
+317758,WY,Acute Care Hospitals,Pediatric Pneumonia,391,5.3,4.84,3.1,11.66,87.0,2021
+140680,IL,Critical Access Hospitals,Pediatric Pneumonia,141,4.6,5.07,3.3,12.22,65.1,2022
+430522,AR,Children's Hospital,Pediatric Seizure,3285,9.6,1.71,3.0,8.88,86.4,2021
+268608,LA,Acute Care Hospitals,Pediatric Gastroenteritis,466,7.0,4.83,3.4,14.08,77.2,2022
+381508,OK,Critical Access Hospitals,Pediatric Diabetes Complication,150,7.7,3.56,5.2,6.94,79.3,2023
+184390,AK,Acute Care Hospitals,Pediatric UTI,740,6.9,1.12,2.8,14.83,64.6,2022
+436118,MO,Acute Care Hospitals,Pediatric Asthma,234,9.0,4.15,2.4,20.62,73.6,2023
+428374,MN,Acute Care Hospitals,Pediatric Pneumonia,173,7.8,3.21,1.8,10.21,84.7,2023
+257862,AR,Acute Care Hospitals,Pediatric UTI,407,10.0,1.64,2.3,12.48,30.0,2022
+113199,WV,Acute Care Hospitals,Pediatric Asthma,615,4.9,2.88,2.9,10.67,77.8,2021
+339446,NY,Acute Care Hospitals,Neonatal Jaundice,67,6.2,3.5,3.3,8.55,69.9,2023
+147175,IL,Children's Hospital,Pediatric Gastroenteritis,2841,6.7,3.45,2.7,8.6,76.5,2023
+084871,VA,Children's Hospital,Pediatric Pneumonia,3039,5.8,0.57,3.8,7.43,78.5,2022
+058459,MA,Children's Hospital,Pediatric Diabetes Complication,1340,4.9,2.63,2.6,7.15,78.4,2023
+510150,VT,Acute Care Hospitals,Pediatric Diabetes Complication,189,5.5,4.78,4.7,15.0,71.3,2023
+477575,OR,Acute Care Hospitals,Pediatric Asthma,799,7.9,3.63,3.8,7.3,85.4,2023
+436834,OR,Children's Hospital,Neonatal Jaundice,687,7.2,1.93,3.2,4.66,81.1,2023
+454155,TX,Acute Care Hospitals,Pediatric Asthma,467,7.9,3.11,4.0,12.42,38.9,2021
+293061,WA,Children's Hospital,Pediatric Gastroenteritis,3487,8.8,2.36,2.3,6.29,87.3,2021
+164740,NM,Acute Care Hospitals,Pediatric Seizure,176,8.1,5.28,3.2,14.09,81.0,2021
+604917,CA,Acute Care Hospitals,Pediatric Pneumonia,759,2.8,4.22,2.8,14.98,75.0,2023
+135711,NM,Children's Hospital,Pediatric Gastroenteritis,3583,7.0,1.43,3.3,8.82,83.9,2021
+401560,NE,Acute Care Hospitals,Pediatric Asthma,108,4.7,2.35,4.1,10.33,61.3,2021
+271942,NV,Children's Hospital,Pediatric Seizure,2462,8.1,2.16,3.0,9.73,75.2,2021
+575493,NM,Children's Hospital,Pediatric Appendicitis,4056,9.1,2.85,3.2,9.94,70.7,2022
+555176,ID,Critical Access Hospitals,Pediatric Appendicitis,55,7.0,2.33,4.0,7.88,96.7,2021
+473639,WI,Children's Hospital,Pediatric Diabetes Complication,4485,9.4,2.48,2.7,4.4,84.5,2023
+076614,NE,Critical Access Hospitals,Neonatal Jaundice,596,6.6,2.72,4.6,8.49,58.5,2023
+107252,OR,Children's Hospital,Pediatric Gastroenteritis,1466,9.9,3.02,2.6,9.75,89.7,2023
+266703,NV,Acute Care Hospitals,Pediatric Gastroenteritis,652,5.3,3.67,5.1,7.63,79.2,2021
+341536,CO,Acute Care Hospitals,Pediatric Seizure,292,6.7,2.67,3.3,10.09,50.2,2022
+539904,DE,Acute Care Hospitals,Pediatric Gastroenteritis,163,5.5,1.75,3.8,11.08,49.0,2021
+197331,OR,Children's Hospital,Pediatric Diabetes Complication,2866,7.6,0.53,3.7,6.06,80.4,2021
+354208,LA,Acute Care Hospitals,Pediatric Diabetes Complication,157,7.4,5.64,3.1,13.45,60.6,2023
+108247,NM,Acute Care Hospitals,Pediatric Appendicitis,320,6.1,3.05,4.4,10.92,70.4,2021
+455799,FL,Acute Care Hospitals,Pediatric Seizure,771,4.9,3.36,3.2,7.08,61.6,2021
+080675,IL,Critical Access Hospitals,Pediatric Seizure,768,6.7,5.37,1.6,13.06,74.7,2021
+148740,CA,Acute Care Hospitals,Pediatric Diabetes Complication,736,9.1,4.74,3.6,10.87,51.7,2021
+270223,IL,Children's Hospital,Neonatal Jaundice,3002,7.5,2.98,3.9,5.22,75.0,2021
+204852,UT,Children's Hospital,Pediatric UTI,2031,7.9,1.23,3.5,7.62,74.5,2023
+084300,MN,Acute Care Hospitals,Pediatric Pneumonia,776,6.1,5.38,4.3,13.57,84.4,2021
+544278,IA,Acute Care Hospitals,Neonatal Jaundice,703,8.3,3.05,5.0,12.1,84.7,2023
+271304,AL,Critical Access Hospitals,Pediatric Asthma,625,6.9,2.29,4.6,16.13,86.4,2023
+607348,TN,Acute Care Hospitals,Pediatric Diabetes Complication,443,4.9,3.99,3.6,14.06,59.7,2023
+107794,SC,Acute Care Hospitals,Pediatric UTI,688,4.3,3.13,2.9,10.41,66.4,2022
+043327,CA,Acute Care Hospitals,Pediatric UTI,293,5.4,3.8,2.9,4.84,90.3,2022
+572337,IL,Children's Hospital,Pediatric Diabetes Complication,515,6.8,2.04,2.0,7.65,66.2,2022
+181340,KY,Acute Care Hospitals,Pediatric Diabetes Complication,424,4.1,3.07,5.1,11.21,46.5,2022
+661333,WA,Acute Care Hospitals,Pediatric UTI,497,3.0,1.62,3.3,14.93,59.7,2021
+338839,ME,Children's Hospital,Pediatric Gastroenteritis,3906,5.9,2.03,1.6,6.52,54.3,2023
+474657,MI,Children's Hospital,Pediatric Diabetes Complication,2565,8.1,2.66,2.3,8.08,76.5,2021
+071325,NM,Children's Hospital,Pediatric Seizure,633,6.9,2.82,3.2,6.68,85.0,2022
+213881,NE,Children's Hospital,Pediatric UTI,1690,6.5,1.77,3.2,10.13,79.7,2022
+366779,VA,Children's Hospital,Pediatric Seizure,712,10.0,0.93,2.7,8.87,67.7,2022
+308831,LA,Acute Care Hospitals,Pediatric Gastroenteritis,792,3.4,2.47,3.5,15.16,68.6,2023
+617315,NV,Acute Care Hospitals,Pediatric Seizure,449,6.8,2.95,3.7,14.34,78.9,2021
+030423,MA,Acute Care Hospitals,Neonatal Jaundice,761,7.0,3.21,5.2,10.83,69.4,2023
+622983,PA,Acute Care Hospitals,Pediatric Pneumonia,181,5.1,3.65,3.0,16.39,74.5,2023
+170228,ND,Acute Care Hospitals,Pediatric UTI,147,8.6,3.94,3.4,11.4,47.1,2022
+094492,AK,Acute Care Hospitals,Pediatric Gastroenteritis,239,6.9,3.26,2.9,11.35,59.0,2023
+156992,TN,Children's Hospital,Pediatric Asthma,4430,7.5,2.91,2.7,11.31,62.9,2021
+480406,VT,Children's Hospital,Pediatric Seizure,3464,8.8,1.36,2.5,8.39,89.3,2023
+429067,UT,Children's Hospital,Pediatric Appendicitis,4312,6.5,3.22,2.2,4.28,69.4,2023
+522263,WA,Children's Hospital,Pediatric Pneumonia,2365,6.4,2.3,2.0,5.9,87.5,2023
+269948,IL,Acute Care Hospitals,Pediatric Seizure,50,8.8,2.24,2.7,9.08,64.4,2021
+533482,TX,Children's Hospital,Pediatric Seizure,954,8.2,2.31,1.8,7.95,76.1,2021
+232956,KY,Acute Care Hospitals,Pediatric Seizure,280,9.6,4.09,3.9,15.8,28.2,2022
+219268,UT,Acute Care Hospitals,Pediatric Pneumonia,446,8.2,4.87,5.1,13.18,47.1,2023
+261084,TN,Children's Hospital,Pediatric Pneumonia,2247,7.0,3.59,3.2,9.8,62.9,2022
+250175,LA,Acute Care Hospitals,Pediatric Seizure,716,4.0,3.74,3.5,9.9,77.9,2023
+549132,WA,Children's Hospital,Pediatric Diabetes Complication,899,9.0,1.92,2.4,6.15,98.0,2023
+093668,MO,Acute Care Hospitals,Pediatric Asthma,636,3.7,4.81,3.1,4.72,61.2,2022
+378204,NY,Children's Hospital,Pediatric Appendicitis,568,7.7,1.54,2.7,9.93,84.8,2023
+250063,OR,Acute Care Hospitals,Pediatric UTI,695,6.2,1.38,2.7,9.09,54.5,2023
+389581,KS,Critical Access Hospitals,Pediatric Gastroenteritis,404,7.7,4.69,2.4,12.47,55.2,2023
+016183,HI,Critical Access Hospitals,Pediatric Gastroenteritis,517,7.4,4.44,3.5,19.87,67.6,2021
+597081,NC,Acute Care Hospitals,Pediatric Pneumonia,250,3.4,2.83,3.8,5.43,54.1,2022
+576848,MA,Children's Hospital,Pediatric Asthma,4124,8.5,2.76,2.8,8.19,82.6,2021
+229685,RI,Acute Care Hospitals,Pediatric Seizure,680,8.1,2.22,3.1,13.54,82.9,2022
+509949,MI,Critical Access Hospitals,Pediatric UTI,743,5.6,3.07,3.4,9.14,71.6,2022
+407383,MN,Acute Care Hospitals,Pediatric Asthma,118,8.2,2.86,2.8,13.7,54.1,2022
+301705,CT,Acute Care Hospitals,Neonatal Jaundice,635,10.0,4.26,2.6,13.6,45.8,2021
+518994,VA,Acute Care Hospitals,Pediatric Pneumonia,658,6.8,3.98,2.4,7.05,80.1,2021
+564817,NY,Children's Hospital,Pediatric Asthma,4394,7.4,1.3,1.6,5.77,49.8,2021
+338915,VT,Children's Hospital,Pediatric UTI,3223,6.6,1.68,2.8,12.83,74.2,2021
+638039,LA,Acute Care Hospitals,Pediatric Appendicitis,361,6.8,2.59,2.2,13.99,63.7,2023
+655415,NC,Acute Care Hospitals,Neonatal Jaundice,331,7.3,1.94,4.6,10.66,78.4,2023
+450553,FL,Children's Hospital,Pediatric UTI,4177,5.8,1.77,2.1,7.14,85.7,2023
+339165,VA,Acute Care Hospitals,Pediatric Appendicitis,556,7.9,0.94,2.7,12.91,53.4,2022
+519232,GA,Children's Hospital,Neonatal Jaundice,513,9.9,1.95,3.7,7.87,75.5,2021
+659343,AR,Acute Care Hospitals,Pediatric Seizure,377,9.4,4.64,4.5,10.98,73.3,2023
+497116,TN,Acute Care Hospitals,Pediatric Appendicitis,253,6.0,3.07,2.7,13.65,38.1,2023
+258238,MA,Children's Hospital,Neonatal Jaundice,3679,9.4,2.15,2.3,6.09,84.1,2023
+273627,WV,Acute Care Hospitals,Neonatal Jaundice,752,7.6,2.99,3.2,9.52,47.9,2021
+528393,WV,Children's Hospital,Pediatric Gastroenteritis,2214,9.0,2.69,3.8,10.55,65.9,2021
+652413,AZ,Children's Hospital,Pediatric Asthma,2692,6.1,2.27,3.1,6.72,75.5,2023
+117176,OK,Acute Care Hospitals,Neonatal Jaundice,548,8.6,4.03,3.1,11.83,89.1,2023
+506172,OH,Acute Care Hospitals,Pediatric UTI,104,7.7,3.35,3.0,14.04,59.4,2021
+288086,WI,Critical Access Hospitals,Pediatric Asthma,674,7.7,3.15,3.9,11.68,95.9,2023
+266737,KS,Children's Hospital,Pediatric Diabetes Complication,2679,6.3,3.76,2.2,9.92,92.2,2022
+051833,AK,Acute Care Hospitals,Pediatric Asthma,508,5.7,3.07,4.7,10.83,50.2,2021
+226882,HI,Children's Hospital,Neonatal Jaundice,586,6.0,1.44,3.2,6.54,79.5,2021
+136883,IN,Acute Care Hospitals,Pediatric Gastroenteritis,774,9.3,0.94,3.6,12.61,46.5,2021
+410157,KY,Children's Hospital,Pediatric Appendicitis,1914,8.5,1.37,2.4,9.23,76.1,2022
+584486,UT,Children's Hospital,Pediatric Asthma,568,7.7,1.85,2.6,9.09,58.2,2023
+075291,MD,Children's Hospital,Pediatric Seizure,2356,9.3,1.01,3.1,8.44,72.5,2021
+243753,FL,Acute Care Hospitals,Pediatric Gastroenteritis,312,5.4,0.96,5.2,17.68,76.5,2023
+180396,MS,Children's Hospital,Pediatric Pneumonia,1208,8.2,3.11,2.2,9.83,69.8,2021
+445971,MD,Acute Care Hospitals,Neonatal Jaundice,362,4.3,0.6,4.1,9.51,67.7,2021
+335499,SC,Acute Care Hospitals,Pediatric Pneumonia,208,9.4,4.1,4.5,6.4,67.3,2023
+588857,NJ,Children's Hospital,Neonatal Jaundice,854,7.6,2.39,2.1,7.66,73.9,2023
+083373,KS,Children's Hospital,Pediatric Pneumonia,2385,7.2,2.67,2.0,9.09,80.5,2022
+271651,VT,Children's Hospital,Pediatric Diabetes Complication,2641,8.3,1.8,3.3,8.94,64.5,2023
+425012,NV,Acute Care Hospitals,Pediatric Gastroenteritis,378,5.0,2.74,2.4,11.84,44.9,2022
+224182,NY,Children's Hospital,Pediatric Gastroenteritis,2348,8.4,3.08,2.5,7.9,82.4,2023
+392555,CA,Children's Hospital,Pediatric Asthma,4204,6.3,2.5,2.8,6.76,58.2,2021
+175081,OK,Acute Care Hospitals,Pediatric Gastroenteritis,493,5.6,2.02,3.9,12.12,20,2022
+594483,FL,Critical Access Hospitals,Pediatric Pneumonia,523,7.8,2.07,2.5,6.1,43.9,2023
+166295,UT,Children's Hospital,Pediatric Gastroenteritis,1354,6.4,1.66,2.5,9.02,75.3,2023
+173033,NM,Acute Care Hospitals,Neonatal Jaundice,51,5.2,3.26,3.3,13.73,61.9,2023
+527489,IN,Acute Care Hospitals,Pediatric Asthma,57,8.1,4.93,3.3,10.29,42.4,2022
+124577,WV,Acute Care Hospitals,Pediatric Gastroenteritis,602,7.7,2.36,1.8,7.82,50.6,2021
+558178,ND,Acute Care Hospitals,Pediatric Diabetes Complication,538,4.3,5.03,4.8,7.74,44.7,2023
+264802,AL,Children's Hospital,Pediatric Gastroenteritis,3653,9.2,2.22,2.7,9.38,76.1,2021
+234083,MS,Children's Hospital,Pediatric Pneumonia,2755,6.4,1.4,2.9,8.5,68.4,2022
+198074,AK,Acute Care Hospitals,Pediatric Gastroenteritis,54,6.0,2.56,3.2,10.74,76.6,2023
+118619,GA,Children's Hospital,Pediatric Diabetes Complication,4282,6.5,3.66,2.3,11.53,88.6,2023
+442323,ME,Children's Hospital,Pediatric Seizure,1824,7.0,1.39,2.4,8.37,77.2,2022
+495101,RI,Children's Hospital,Pediatric Appendicitis,1539,8.7,0.68,3.6,10.7,81.2,2021
+576391,IA,Acute Care Hospitals,Pediatric Gastroenteritis,404,7.3,3.83,4.1,8.47,58.5,2022
+325569,GA,Children's Hospital,Pediatric Pneumonia,369,9.3,3.65,3.3,10.33,86.4,2021
+251293,WY,Acute Care Hospitals,Pediatric Diabetes Complication,544,6.9,2.95,2.8,10.97,57.2,2022
+461990,WY,Acute Care Hospitals,Pediatric Pneumonia,789,5.3,4.95,3.7,12.1,52.0,2021
+600342,ME,Acute Care Hospitals,Neonatal Jaundice,273,6.6,5.18,4.5,11.57,35.2,2023
+235773,AL,Acute Care Hospitals,Pediatric Diabetes Complication,333,5.8,1.69,3.8,9.98,55.1,2023
+518137,NV,Acute Care Hospitals,Pediatric Appendicitis,636,6.4,4.41,3.7,15.29,58.7,2023
+665675,NM,Children's Hospital,Pediatric Appendicitis,2128,6.0,2.84,2.3,7.28,64.5,2023
+177754,DE,Acute Care Hospitals,Pediatric Gastroenteritis,467,7.8,4.36,3.8,5.8,72.9,2023
+345240,VT,Children's Hospital,Pediatric Pneumonia,93,8.4,3.85,2.2,7.47,91.5,2022
+183149,IA,Acute Care Hospitals,Pediatric Asthma,91,2.4,2.76,2.3,14.13,64.2,2022
+012261,VA,Children's Hospital,Pediatric Seizure,4099,10.0,1.6,2.9,10.5,96.0,2021
+539960,AZ,Acute Care Hospitals,Pediatric Gastroenteritis,639,5.0,2.68,2.0,4.19,60.4,2021
+397478,LA,Acute Care Hospitals,Neonatal Jaundice,610,3.6,4.16,3.2,12.66,58.9,2022
+092628,WA,Acute Care Hospitals,Pediatric Appendicitis,365,10.0,3.66,2.5,12.31,70.7,2021
+327213,KY,Children's Hospital,Pediatric Appendicitis,642,7.5,2.31,3.1,6.58,70.2,2023
+626887,OR,Acute Care Hospitals,Pediatric Seizure,720,6.0,4.71,3.6,6.06,67.0,2022
+539299,UT,Critical Access Hospitals,Pediatric Pneumonia,503,6.4,1.75,4.3,11.94,91.8,2023
+467240,IA,Acute Care Hospitals,Pediatric UTI,432,6.5,3.03,3.7,9.3,57.7,2021
+505949,MT,Acute Care Hospitals,Pediatric UTI,497,4.2,4.48,4.9,10.47,98.8,2023
+485436,IL,Critical Access Hospitals,Neonatal Jaundice,764,7.8,3.28,3.3,13.7,99,2021
+286184,SC,Acute Care Hospitals,Pediatric Seizure,90,4.2,3.67,2.4,10.49,72.0,2022
+069643,MS,Acute Care Hospitals,Pediatric Appendicitis,514,6.8,0.1,4.0,10.09,66.9,2021
+232087,WI,Children's Hospital,Pediatric Asthma,3968,6.6,2.58,2.8,7.69,95.3,2021
+382529,VT,Critical Access Hospitals,Pediatric Asthma,333,6.6,4.02,2.7,10.02,59.4,2023
+452418,KY,Children's Hospital,Pediatric UTI,3911,6.9,1.92,3.3,9.0,66.6,2022
+209660,MS,Acute Care Hospitals,Pediatric Seizure,296,7.4,3.47,2.8,10.34,90.6,2021
+454152,WA,Acute Care Hospitals,Neonatal Jaundice,400,9.3,1.76,5.2,14.82,74.4,2021
+542497,NE,Critical Access Hospitals,Pediatric UTI,147,5.0,3.42,2.3,9.82,89.9,2022
+358322,CT,Children's Hospital,Pediatric Pneumonia,3953,6.8,2.64,3.0,6.47,95.5,2022
+099815,MN,Children's Hospital,Pediatric Pneumonia,3423,9.3,1.38,2.2,6.5,86.8,2023
+441072,TN,Children's Hospital,Pediatric Seizure,2713,8.0,2.02,2.2,10.75,84.7,2022
+474072,SD,Children's Hospital,Pediatric UTI,1422,8.6,1.13,1.7,10.78,82.8,2021
+356955,HI,Acute Care Hospitals,Pediatric Appendicitis,308,5.1,4.24,2.8,15.64,69.8,2022
+086067,WV,Critical Access Hospitals,Pediatric Gastroenteritis,433,6.9,3.3,3.2,6.73,51.0,2023
+156317,VT,Children's Hospital,Pediatric Pneumonia,832,9.1,2.88,2.5,11.6,78.0,2023
+505632,WI,Children's Hospital,Pediatric Appendicitis,901,7.5,1.85,3.3,7.33,81.8,2021
+256278,KS,Acute Care Hospitals,Pediatric Gastroenteritis,549,9.1,3.42,3.6,13.21,60.7,2022
+629177,NJ,Acute Care Hospitals,Pediatric Seizure,571,9.8,5.13,2.2,10.35,57.8,2022
+359760,SD,Acute Care Hospitals,Pediatric UTI,327,5.2,2.95,3.5,13.72,46.8,2022
+245553,KY,Children's Hospital,Pediatric Asthma,2536,7.8,3.57,3.1,6.63,80.5,2022
+514741,OH,Children's Hospital,Pediatric Appendicitis,3958,9.1,1.24,2.8,7.79,69.7,2021
+594005,OK,Acute Care Hospitals,Pediatric Diabetes Complication,203,5.2,4.15,3.4,16.47,78.5,2023
+634378,MO,Acute Care Hospitals,Neonatal Jaundice,650,3.3,3.68,3.2,7.67,69.1,2022
+159812,ME,Acute Care Hospitals,Neonatal Jaundice,432,5.6,3.66,3.1,15.81,52.9,2023
+300783,NH,Acute Care Hospitals,Pediatric Asthma,338,9.2,1.87,5.3,19.89,62.7,2022
+239259,LA,Children's Hospital,Pediatric Asthma,3641,8.5,2.15,2.3,8.28,79.5,2022
+240915,NY,Acute Care Hospitals,Pediatric Pneumonia,348,9.0,3.68,1.6,16.59,42.1,2021
+230862,OH,Critical Access Hospitals,Neonatal Jaundice,195,5.7,3.92,3.3,11.75,76.9,2023
+364509,KS,Acute Care Hospitals,Pediatric Asthma,765,7.4,1.91,4.8,15.34,70.2,2021
+035991,NM,Acute Care Hospitals,Pediatric Appendicitis,707,6.1,3.85,3.2,6.16,80.4,2023
+537277,ND,Children's Hospital,Pediatric UTI,1677,9.6,3.24,2.0,8.41,74.6,2023
+301477,NV,Acute Care Hospitals,Pediatric Gastroenteritis,25,4.2,3.64,2.9,12.85,75.2,2021
+375963,PA,Critical Access Hospitals,Pediatric Pneumonia,799,6.5,2.56,4.5,10.26,64.7,2023
+449899,AR,Children's Hospital,Pediatric Gastroenteritis,2962,5.8,1.67,3.1,9.29,65.0,2023
+445021,TN,Acute Care Hospitals,Pediatric Asthma,207,5.9,1.99,2.6,15.94,73.5,2022
+117474,VA,Critical Access Hospitals,Pediatric Appendicitis,582,5.9,1.86,2.4,9.77,92.0,2022
+209313,WA,Critical Access Hospitals,Pediatric Gastroenteritis,577,7.4,5.44,3.6,10.69,63.5,2022
+122236,NJ,Children's Hospital,Pediatric Diabetes Complication,4194,5.3,1.93,2.4,6.83,84.0,2023
+288518,KS,Acute Care Hospitals,Pediatric Diabetes Complication,561,7.5,1.47,4.7,11.58,64.0,2022
+633399,MA,Acute Care Hospitals,Pediatric UTI,666,7.9,4.32,5.0,13.87,59.4,2021
+175410,ID,Children's Hospital,Pediatric Asthma,858,5.7,2.98,2.3,6.8,79.1,2023
+669177,PA,Acute Care Hospitals,Pediatric UTI,60,9.3,3.55,5.4,11.99,52.7,2023
+334309,NY,Children's Hospital,Pediatric Diabetes Complication,3006,8.7,2.33,1.8,10.92,58.2,2023
+566927,AZ,Children's Hospital,Pediatric Pneumonia,2539,6.8,4.01,3.6,10.13,81.0,2023
+047779,MO,Acute Care Hospitals,Pediatric Gastroenteritis,593,4.4,4.84,3.0,11.27,75.7,2023
+259566,MN,Critical Access Hospitals,Pediatric Diabetes Complication,729,5.8,3.74,3.8,14.34,42.4,2022
+578533,TX,Children's Hospital,Pediatric UTI,2936,3.9,1.87,2.2,9.42,59.1,2023
+302076,NV,Acute Care Hospitals,Neonatal Jaundice,633,6.0,2.43,3.6,4.13,55.2,2022
+218497,MS,Critical Access Hospitals,Pediatric Asthma,753,8.9,3.59,3.3,1.32,53.7,2022
+411125,AL,Acute Care Hospitals,Neonatal Jaundice,237,6.2,3.35,4.0,7.0,62.8,2022
+309106,OK,Children's Hospital,Pediatric Gastroenteritis,1328,7.6,2.6,4.1,8.2,86.1,2022
+013718,CO,Acute Care Hospitals,Neonatal Jaundice,592,3.6,3.01,3.5,9.5,79.5,2023
+546266,VT,Children's Hospital,Pediatric Pneumonia,3175,8.3,1.72,1.5,6.01,66.6,2022
+126971,NE,Children's Hospital,Pediatric Asthma,1907,6.5,1.35,3.5,9.05,96.3,2022
+491742,OH,Children's Hospital,Pediatric Asthma,1304,5.9,3.2,1.0,11.65,66.4,2023
+602684,NC,Children's Hospital,Pediatric Diabetes Complication,1869,9.0,1.9,3.0,8.84,71.4,2023
+324570,WV,Children's Hospital,Pediatric Diabetes Complication,3314,7.9,1.91,2.5,9.98,66.1,2022
+333233,MT,Acute Care Hospitals,Neonatal Jaundice,584,7.9,3.25,2.2,13.47,82.4,2023
+095966,CO,Children's Hospital,Neonatal Jaundice,2903,7.1,1.36,3.5,9.97,69.1,2022
+573055,SC,Critical Access Hospitals,Pediatric Gastroenteritis,648,8.0,0.66,3.5,16.24,69.9,2021
+143471,WI,Children's Hospital,Pediatric Appendicitis,1259,9.6,2.27,2.9,9.96,78.1,2021
+252496,MI,Acute Care Hospitals,Neonatal Jaundice,767,8.6,3.62,3.3,15.07,78.6,2023
+591344,GA,Children's Hospital,Pediatric Asthma,4365,7.8,3.32,3.0,9.19,56.4,2022
+542324,AR,Critical Access Hospitals,Pediatric Asthma,680,7.6,4.81,2.4,5.36,90.1,2022
+197242,CT,Children's Hospital,Neonatal Jaundice,3216,9.2,3.7,2.7,7.06,68.4,2022
+168158,RI,Children's Hospital,Neonatal Jaundice,1577,7.8,1.21,2.9,8.0,49.9,2021
+323119,ND,Acute Care Hospitals,Pediatric Asthma,170,5.5,4.24,4.1,9.74,60.5,2023
+452667,LA,Children's Hospital,Pediatric Diabetes Complication,2160,6.4,3.23,3.6,8.69,68.8,2022
+542343,IA,Children's Hospital,Pediatric Pneumonia,1174,7.6,2.77,2.1,6.34,68.5,2023
+112665,IA,Acute Care Hospitals,Pediatric Gastroenteritis,256,7.2,2.27,2.6,9.25,40.6,2021
+453144,IN,Children's Hospital,Pediatric Gastroenteritis,1707,7.1,1.51,3.7,7.08,59.1,2021
+238276,TN,Children's Hospital,Pediatric Pneumonia,2650,6.8,0.28,3.2,9.44,74.0,2021
+058051,WA,Children's Hospital,Pediatric Diabetes Complication,3441,7.1,0.46,3.7,9.5,77.4,2023
+570087,LA,Children's Hospital,Pediatric Pneumonia,1589,8.0,2.22,3.6,7.94,59.6,2023
+584554,OR,Acute Care Hospitals,Pediatric UTI,36,9.2,2.71,4.1,15.52,59.1,2022
+412631,VA,Acute Care Hospitals,Pediatric Diabetes Complication,198,6.6,2.55,3.5,12.17,89.7,2021
+481030,LA,Acute Care Hospitals,Neonatal Jaundice,217,10.0,4.96,4.2,17.8,71.8,2022
+302684,VT,Acute Care Hospitals,Neonatal Jaundice,478,7.9,1.33,2.1,7.66,65.3,2023
+077137,MA,Acute Care Hospitals,Pediatric Asthma,618,4.5,1.93,3.3,11.84,49.1,2021
+366700,ND,Acute Care Hospitals,Pediatric Asthma,762,5.7,1.85,3.2,10.66,64.1,2022
+053861,NH,Acute Care Hospitals,Pediatric Seizure,302,7.3,1.83,4.1,15.68,87.3,2021
+336859,NJ,Critical Access Hospitals,Pediatric Pneumonia,102,8.7,3.88,4.3,8.92,56.8,2022
+286808,NE,Acute Care Hospitals,Neonatal Jaundice,614,7.1,3.43,3.1,9.32,59.0,2023
+552718,HI,Children's Hospital,Pediatric Pneumonia,797,6.2,1.79,3.6,9.88,90.5,2023
+239472,NC,Children's Hospital,Pediatric UTI,1449,6.2,2.64,2.4,10.69,66.5,2021
+140890,WY,Children's Hospital,Pediatric Appendicitis,3487,9.7,1.6,2.0,9.18,94.6,2021
+660811,FL,Acute Care Hospitals,Pediatric Seizure,22,4.4,3.25,3.4,12.95,93.5,2022
+598509,KS,Acute Care Hospitals,Pediatric Seizure,612,7.1,1.96,3.3,11.18,48.8,2023
+011774,LA,Acute Care Hospitals,Pediatric UTI,678,9.9,3.41,3.8,8.36,76.1,2022
+556623,MI,Children's Hospital,Pediatric Pneumonia,451,8.2,1.67,2.4,5.65,55.1,2023
+253963,VT,Children's Hospital,Pediatric Asthma,3000,8.6,1.82,3.1,6.81,94.5,2021
+487539,WI,Acute Care Hospitals,Pediatric Pneumonia,573,7.4,3.03,3.2,8.99,78.8,2023
